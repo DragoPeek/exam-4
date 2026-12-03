@@ -873,7 +873,7 @@ body{
 
     .sec5-input,  .sec5-btn {
         height: 54px;
-        border-radius: 26px 8px 26px 8px;
+        border-radius: 15px 60px 156px 60px;
     }
     .sec5-right{
         display: none;
@@ -922,6 +922,7 @@ body{
     flex-direction: column;
     align-items: center;
     text-align: left;
+    margin-right: 10px;
 }
 
 .sec6-card img {
@@ -932,10 +933,11 @@ body{
 }
 
 .sec6-card p {
-    font-size: 13px;
+    font-size: 16px;
     line-height: 1.5;
     color: #2D2D2D;
     width: 100%;
+    font-weight: 400;
 }
 
 .sec6-bot {
@@ -1259,5 +1261,276 @@ body{
 
     .sec8-text {
         font-size: 13px;
+    }
+}
+/*----------sec9-----------*/
+.section9 {
+    background-color: #EF6A62;
+    padding: 55px 0 0;
+}
+
+.sec9-head {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.sec9-left {
+    max-width: 580px;
+    padding-bottom: 65px;
+}
+
+.sec9-h2 {
+    font-size: 38px;
+    line-height: 1.22;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 16px;
+}
+
+.sec9-yellow {
+    color: #FFCF3C;
+}
+
+.sec9-page {
+    font-size: 16px;
+    color: white;
+    margin-bottom: 32px;
+}
+
+.sec9-form {
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+    max-width: 540px;
+}
+
+.sec9-zegna, .sec9-col {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.sec9-label {
+    font-size: 12px;
+    color: #ffffff;
+    margin-bottom: 8px;
+}
+
+.sec9-input {
+    box-sizing: border-box;
+    width: 100%;
+    height: 52px;
+    background-color: #ffffff;
+    border: none;
+    border-radius: 15px 40px 15px 40px;
+    padding: 0 20px;
+    font-size: 14px;
+    color: #2D2D2D;
+}
+
+.sec9-input::placeholder {
+    color: #B7B4D3;
+}
+
+.sec9-a {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    margin-top: 16px;
+}
+.sec9-a span {
+    font-size: 11px;
+    color: white;
+}
+
+.sec9-btn {
+    margin-top: 16px;
+    height: 52px;
+    background-color: #FBD234;
+    color: #2D2D2D;
+    border: none;
+    border-radius: 15px 40px 15px 40px;
+    font-size: 16px;
+    font-weight: 400;
+    cursor: pointer;
+}
+
+.sec9-btn:hover {
+    background-color: #FFCF3C;
+}
+
+.sec9-right {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+}
+
+.sec9-right img {
+    max-width: 520px;
+    display: block;
+}
+
+/*----------footer-----------*/
+.footer {
+    background-color: #6B6588;
+    padding: 24px 0;
+}
+
+.foot-head {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.foot-i {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 35px;
+    font-size: 14px;
+    color: #ABA8C5;
+    font-weight: 400;
+}
+
+.foot-socials {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.foot-icon {
+    align-items: center;
+}
+
+@media (max-width: 500px) {
+    .section9 {
+        padding: 40px 0 35px;
+    }
+
+    .sec9-head {
+        padding: 0 15px;
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+        min-width: 0;
+    }
+
+    .sec9-left {
+        max-width: 100%;
+        width: 100%;
+        padding-bottom: 0;
+        text-align: center;
+        min-width: 0;
+    }
+
+    .sec9-h2 {
+        font-size: 26px;
+        line-height: 1.25;
+        margin-bottom: 12px;
+    }
+
+    .sec9-h2 br,  .sec9-a span br {
+        display: none;
+    }
+
+    .sec9-page {
+        font-size: 14px;
+        line-height: 1.45;
+        margin-bottom: 24px;
+    }
+
+    .sec9-form {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        max-width: 100%;
+        text-align: left;
+    }
+
+    .sec9-zegna, .sec9-col {
+        display: contents;
+    }
+
+    .sec9-zegna .sec9-label {
+        order: 1;
+        margin-bottom: 6px;
+    }
+
+    .sec9-zegna .sec9-input {
+        order: 2;
+    }
+
+    .sec9-col .sec9-label {
+        order: 3;
+        margin-bottom: 6px;
+    }
+
+    .sec9-col .sec9-input {
+        order: 4;
+    }
+
+    .sec9-btn {
+        order: 5;
+        margin-top: 8px;
+    }
+
+    .sec9-a {
+        order: 6;
+        margin-top: 8px;
+    }
+
+    .sec9-input, .sec9-btn {
+        height: 54px;
+    }
+
+    .sec9-right {
+        display: none;
+    }
+
+    .footer {
+        padding: 32px 0 36px;
+    }
+
+    .foot-head {
+        padding: 0 15px;
+        flex-direction: column;
+        align-items: center;
+        gap: 24px;
+        min-width: 0;
+    }
+
+    .foot-info {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 10px;
+        font-size: 12px;
+    }
+
+    .foot-socials {
+        gap: 6px;
+        flex-wrap: nowrap;
+        justify-content: center;
+    }
+
+    .foot-icon {
+        width: 38px;
+        height: 38px;
+        border-radius: 10px;
+    }
+
+    .foot-icon img {
+        width: 16px;
+        height: 16px;
     }
 }
