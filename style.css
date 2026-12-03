@@ -879,3 +879,147 @@ body{
         display: none;
     }
 }
+/*--------------sec6-------*/
+.section6 {
+    background-color: #F5F4FF;
+    padding: 75px 0 85px;
+}
+
+.sec6-head {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.sec6-h2 {
+    text-align: center;
+    font-size: 36px;
+    font-weight: 700;
+    color: #2D2D2D;
+    margin-bottom: 16px;
+}
+
+.sec6-page {
+    text-align: center;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #6D698C;
+    margin-bottom: 45px;
+}
+
+.sec6-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 42px;
+}
+
+.sec6-card {
+    background-color: white;
+    border-radius: 16px;
+    padding: 36px 24px 32px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: left;
+}
+
+.sec6-card img {
+    width: 64px;
+    height: 64px;
+    margin-bottom: 26px;
+    display: block;
+}
+
+.sec6-card p {
+    font-size: 13px;
+    line-height: 1.5;
+    color: #2D2D2D;
+    width: 100%;
+}
+
+.sec6-bot {
+    text-align: center;
+    font-size: 14px;
+    line-height: 1.55;
+    color: #6D698C;
+    margin-bottom: 24px;
+}
+
+.sec6-btnwrap {
+    display: flex;
+    justify-content: center;
+}
+
+.sec6-btn {
+    background-color: #EF584E;
+    color: #ffffff;
+    border: none;
+    border-radius: 15px 40px 15px 40px;
+    padding: 16px 42px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+@media (max-width: 500px){
+    .section6 {
+        padding: 45px 0 55px;
+    }
+
+    .sec6-head {
+        padding: 0 15px;
+        min-width: 0;
+    }
+
+    .sec6-h2 {
+        font-size: 24px;
+        line-height: 1.25;
+        margin-bottom: 12px;
+    }
+
+    .sec6-h2 br,  .sec6-page br,  .sec6-bot br {
+        display: none;
+    }
+
+    .sec6-page {
+        font-size: 14px;
+        line-height: 1.45;
+        margin-bottom: 28px;
+    }
+
+    .sec6-cards {
+        grid-template-columns: 1fr;
+        gap: 16px;
+        margin-bottom: 28px;
+    }
+
+    .sec6-card {
+        padding: 32px 22px;
+        text-align: center;
+        min-width: 0;
+    }
+
+    .sec6-card img {
+        width: 56px;
+        height: 56px;
+        margin-bottom: 20px;
+    }
+
+    .sec6-card p {
+        font-size: 13px;
+        line-height: 1.5;
+        text-align: center;
+    }
+
+    .sec6-bot {
+        font-size: 13px;
+        line-height: 1.5;
+        margin-bottom: 22px;
+    }
+
+    .sec6-btn {
+        width: 100%;
+        max-width: 320px;
+        padding: 16px 24px;
+    }
+}
