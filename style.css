@@ -404,6 +404,10 @@ body{
 }
 /*---------------------*/
 @media (max-width: 500px) {
+     html, body {
+        overflow-x: hidden;
+        width: 100%;
+    }
 
     .head1-img,   .num,   .head-bot {
         display: none;
