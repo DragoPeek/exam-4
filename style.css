@@ -1023,3 +1023,133 @@ body{
         padding: 16px 24px;
     }
 }
+/*----------sec7-----------*/
+.section7 {
+    background-color: #F5F4FF;
+    padding: 30px 0 90px;
+}
+
+.sec7-head {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.sec7-card {
+    background-color: #EAE7FF;
+    border-radius: 24px 24px 72px 24px;
+    padding: 40px 60px 0 40px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.sec7-left {
+    flex: 0 0 42%;
+    display: flex;
+    align-items: flex-end;
+}
+
+.sec7-left img {
+    max-width: 410px;
+    height: auto;
+    display: block;
+}
+
+.sec7-right {
+    flex: 1;
+    padding-bottom: 52px;
+    max-width: 520px;
+}
+
+.sec7-h2 {
+    font-size: 38px;
+    line-height: 1.22;
+    font-weight: 700;
+    color: #2D2D2D;
+    margin-bottom: 22px;
+}
+
+.sec7-page {
+    font-size: 14px;
+    line-height: 1.55;
+    color: #6D698C;
+    margin-bottom: 18px;
+}
+
+.sec7-text {
+    font-size: 14px;
+    line-height: 1.55;
+    color: #6D698C;
+    margin-bottom: 28px;
+}
+
+.sec7-text strong {
+    font-weight: 700;
+    color: #2D2D2D;
+}
+
+.sec7-btn {
+    background-color: #5B45FF;
+    color: #ffffff;
+    border: none;
+    border-radius: 15px 40px 15px 40px;
+    padding: 15px 46px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+}
+@media (max-width: 500px){
+    .section7 {
+        padding: 20px 0 50px;
+    }
+
+    .sec7-head {
+        padding: 0 15px;
+        min-width: 0;
+    }
+
+    .sec7-card {
+        border-radius: 16px;
+        padding: 28px 20px 30px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0;
+    }
+
+    .sec7-left {
+        display: none;
+    }
+
+    .sec7-right {
+        padding-bottom: 0;
+    }
+
+    .sec7-h2 {
+        font-size: 24px;
+        line-height: 1.25;
+        margin-bottom: 16px;
+    }
+
+    .sec7-h2 br, .sec7-page br, .sec7-text br {
+        display: none;
+    }
+
+    .sec7-page,
+    .sec7-text {
+        font-size: 13px;
+        line-height: 1.5;
+        margin-bottom: 14px;
+    }
+
+    .sec7-text {
+        margin-bottom: 22px;
+    }
+
+    .sec7-btn {
+        width: 100%;
+        padding: 15px 24px;
+        text-align: center;
+    }
+}
